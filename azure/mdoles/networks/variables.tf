@@ -17,15 +17,3 @@ variable "az_net_sku" {
 variable "az_fw_private_sku_name" {
   type = string
 }
-
-variable "az_fw_private_net_rule_dest_ports" {
-  type = list(string)
-}
-
-variable "az_fw_private_net_rule_dest_addresses" {
-  type = list(string)
-}
-
-variable "az_fw_private_net_rule_dest_protocols" {
-  type = list(string)
-}
