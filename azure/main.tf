@@ -1,19 +1,17 @@
-resource "azurerm_resource_group" "az_rg" {
-  name = "${local.name_project}_rg"
-  location = local.azure_location
+modules "azure_rg" {
+  source = "./modules/rg"
+  name_project = var.name_project
+  azure_location = var.azure_location
 }
 
-
-
 module "azure_networks" {
-  source = "./modules/networks"
-
-  name_project              = local.name_project
-  az_net_address_space      = var.az_net_address_space
-  az_subnet_private_prefixe = var.az_subnet_private_prefixe
-  az_net_alloc_method       = var.az_net_alloc_method
-  az_fw_private_sku_tier    = var.az_fw_private_sku_tier
-  az_fw_private_sku_name    = var.az_fw_private_sku_name
+  source                    = "./modules/networks"
+  azure_rg_name             = module.1-rg.azure_rg_name
+  name_project              = var.name_project
+  az_vnet_scope             = var.az_vnet_scope
+  azure_location            = var.azure_location
+  az_subnet_private         = var.az_subnet_private
+  az_pip_alloc_method       = var.az_pip_alloc_method
 }
 
 module "azure_vm" {
