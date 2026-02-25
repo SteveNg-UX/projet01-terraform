@@ -10,7 +10,7 @@ module "azure_networks" {
   name_project              = var.name_project
   az_vnet_scope             = var.az_vnet_scope
   azure_location            = var.azure_location
-  az_subnet_private         = var.az_subnet_private
+  az_subnet_private_prefixe         = var.az_subnet_private_prefixe
   az_pip_alloc_method       = var.az_pip_alloc_method
 }
 
