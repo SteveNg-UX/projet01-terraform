@@ -34,5 +34,5 @@ module "nsg" {
   name_project            = var.name_project
   azure_location          = var.azure_location
   azure_rg_name           = var.azure_rg_name
-  az_subnet_private_name  = var.az_subnet_private_name
+  az_subnet_private_name  = module.subnet.az_subnet_private_name
 }
