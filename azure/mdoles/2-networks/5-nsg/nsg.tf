@@ -1,6 +1,6 @@
 resource "azurerm_network_security_group" "az_nsg" {
   name                = "${var.name_project}_az_nsg"
-  location            = azurerm_resource_group.example.location
+  location            = var.azure_location
   resource_group_name = var.azure_rg_name
 
   security_rule {

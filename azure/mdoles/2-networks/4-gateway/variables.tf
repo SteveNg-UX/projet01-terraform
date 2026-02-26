@@ -1,11 +1,11 @@
-variables "name_project" {
+variable "name_project" {
   type = string
 }
 
-variables "azure_location" {
+variable "azure_location" {
   type = string
 }
 
-variables "azure_rg_name" {
+variable "azure_rg_name" {
   type = string
 }

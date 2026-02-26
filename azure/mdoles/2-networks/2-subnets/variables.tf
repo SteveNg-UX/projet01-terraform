@@ -6,10 +6,10 @@ variable "azure_rg_name" {
   type = string
 }
 
-variable "azure_location" {
+variable "az_vnet_name" {
   type = string
 }
 
-variable "az_subnet_private" {
-  type list(string)
+variable "az_subnet_private_prefixe" {
+  type = string
 }

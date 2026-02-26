@@ -11,11 +11,15 @@ variable "azure_location" {
 }
 
 variable "az_vnet_scope" {
-  type list(string)
+  type = list(string)
+}
+
+variable "az_subnet_private_name" {
+  type = string
 }
 
 variable "az_subnet_private_prefixe" {
-  type list(string)
+  type = list(string)
 }
 
 variable "az_pip_alloc_method" {

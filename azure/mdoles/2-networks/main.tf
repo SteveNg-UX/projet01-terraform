@@ -13,6 +13,7 @@ module "subnet" {
   name_project        = var.name_project
   azure_location      = var.azure_location
   azure_rg_name       = var.azure_rg_name
+  az_vnet_name        = var.az_vnet_name
 }
 
 module "pip" {
@@ -20,6 +21,7 @@ module "pip" {
   name_project        = var.name_project
   azure_location      = var.azure_location
   azure_rg_name       = var.azure_rg_name
+  az_pip_alloc_method = var.az_pip_alloc_method
 }
 
 module "gateway" {
