@@ -4,14 +4,11 @@ module "vnet" {
   azure_location      = var.azure_location
   azure_rg_name       = var.azure_rg_name
   az_vnet_scope       = var.az_vnet_scope
-  az_subnet_private   = var.az_subnet_private
-  az_pip_alloc_method = var.az_pip_alloc_method
 }
 
 module "subnet" {
   source              = "./2-subnets"
   name_project        = var.name_project
-  azure_location      = var.azure_location
   azure_rg_name       = var.azure_rg_name
   az_vnet_name        = var.az_vnet_name
 }

@@ -11,5 +11,5 @@ variable "az_vnet_name" {
 }
 
 variable "az_subnet_private_prefixe" {
-  type = string
+  type = list(string)
 }
