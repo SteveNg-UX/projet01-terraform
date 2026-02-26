@@ -1,5 +1,5 @@
 module "azure_rg" {
-  source = "./modules/rg"
+  source = "./modules/1-rg"
   name_project = var.name_project
   azure_location = var.azure_location
 }

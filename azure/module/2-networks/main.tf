@@ -7,10 +7,11 @@ module "vnet" {
 }
 
 module "subnet" {
-  source              = "./2-subnets"
-  name_project        = var.name_project
-  azure_rg_name       = var.azure_rg_name
-  az_vnet_name        = var.az_vnet_name
+  source                    = "./2-subnets"
+  name_project              = var.name_project
+  azure_rg_name             = var.azure_rg_name
+  az_vnet_name              = module.vnet.az_vnet_name
+  az_subnet_private_prefixe = var.az_subnet_private_prefixe
 }
 
 module "pip" {
