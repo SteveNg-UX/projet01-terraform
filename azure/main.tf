@@ -1,11 +1,11 @@
 module "azure_rg" {
-  source = "./modules/1-rg"
+  source = "./module/1-rg"
   name_project = var.name_project
   azure_location = var.azure_location
 }
 
 module "azure_networks" {
-  source                    = "./modules/2-networks"
+  source                    = "./module/2-networks"
   azure_rg_name             = module.azure_rg.azure_rg_name
   name_project              = var.name_project
   az_vnet_scope             = var.az_vnet_scope
