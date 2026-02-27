@@ -1,8 +1,8 @@
-variable "azure_rg_name" {
+variable "name_project" {
   type = string
 }
 
-variable "name_project" {
+variable "azure_rg_name" {
   type = string
 }
 
@@ -10,8 +10,10 @@ variable "azure_location" {
   type = string
 }
 
+
+
 variable "subnet_id" {
-  type = string
+  type    = string
 }
 
 variable "vm_size" {
