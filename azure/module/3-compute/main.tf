@@ -16,7 +16,8 @@ module "vm" {
 
 module "disk" {
   source  = "./3-disk"
-  name_project    = var.name_project
-  azure_rg_name   = var.azure_rg_name
-  azure_location  = var.azure_location
+  name_project      = var.name_project
+  azure_rg_name     = var.azure_rg_name
+  azure_location    = var.azure_location
+  az_vm_private_id  = module.vm.az_vm_private_id
 }
