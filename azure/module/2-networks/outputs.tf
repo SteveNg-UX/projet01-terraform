@@ -6,6 +6,10 @@ output "az_subnet_private_name" {
   value = module.subnet.az_subnet_private_name
 }
 
+output "az_subnet_private_id" {
+  value = module.subnet.az_subnet_private_id
+}
+
 output "az_pip_name" {
   value = module.pip.az_pip_name
 }

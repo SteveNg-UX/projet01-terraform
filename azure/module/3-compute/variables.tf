@@ -12,11 +12,12 @@ variable "azure_location" {
 
 
 
-variable "subnet_id" {
+variable "az_subnet_private_id" {
   type    = string
 }
 
-variable "vm_size" {
-  type    = string
-  default = "Standard_F2"
+
+
+variable "az_vnic_private" {
+  type = string
 }

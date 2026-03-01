@@ -1,9 +1,9 @@
 module "vnic" {
-  source          = "./1-vnic"
-  name_project    = var.name_project
-  azure_rg_name   = var.azure_rg_name
-  azure_location  = var.azure_location
-  #azure_subnet_id = var.azure_subnet_id
+  source                = "./1-vnic"
+  name_project          = var.name_project
+  azure_rg_name         = var.azure_rg_name
+  azure_location        = var.azure_location
+  az_subnet_private_id  = var.az_subnet_private_id
 }
 
 module "vm" {
@@ -11,6 +11,7 @@ module "vm" {
   name_project    = var.name_project
   azure_rg_name   = var.azure_rg_name
   azure_location  = var.azure_location
+  az_vnic_private = module.vnic.az_vnic_private
 }
 
 module "disk" {
