@@ -15,13 +15,3 @@ variable "azure_location" {
 variable "az_subnet_private_id" {
   type    = string
 }
-
-
-
-variable "az_vnic_private" {
-  type = string
-}
-
-variable "az_vm_private_id" {
-  type = string
-}

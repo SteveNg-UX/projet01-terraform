@@ -1,8 +1,8 @@
 resource "azurerm_virtual_machine" "vm_private" {
   name                  = "${var.name_project}_az_vm_private"
-  location              = azurerm_resource_group.example.location
-  resource_group_name   = azurerm_resource_group.example.name
-  network_interface_ids = [azurerm_network_interface.main.id]
+  location              = var.azure_location
+  resource_group_name   = var.azure_rg_name
+  network_interface_ids = [var.az_vnic_private]
   vm_size               = "Standard_DS1_v2"
 
   # Uncomment this line to delete the OS disk automatically when deleting the VM

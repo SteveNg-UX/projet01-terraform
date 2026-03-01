@@ -19,7 +19,7 @@ module "azure_vm" {
   azure_rg_name     = module.azure_rg.azure_rg_name
   name_project      = var.name_project
   azure_location    = var.azure_location
-  az_subnet_private_id = module.azure_networks.subnet.az_subnet_private_id
+  az_subnet_private_id = module.azure_networks.az_subnet_private_id
 }
 
 #module "azure_db" {
