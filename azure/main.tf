@@ -1,7 +1,7 @@
 module "azure_rg" {
-  source = "./module/1-rg"
-  name_project = var.name_project
-  azure_location = var.azure_location
+  source          = "./module/1-rg"
+  name_project    = var.name_project
+  azure_location  = var.azure_location
 }
 
 module "azure_networks" {
@@ -15,17 +15,17 @@ module "azure_networks" {
 }
 
 module "azure_vm" {
-  source            = "./module/3-compute"
-  azure_rg_name     = module.azure_rg.azure_rg_name
-  name_project      = var.name_project
-  azure_location    = var.azure_location
-  az_subnet_private_id = module.azure_networks.az_subnet_private_id
+  source                = "./module/3-compute"
+  azure_rg_name         = module.azure_rg.azure_rg_name
+  name_project          = var.name_project
+  azure_location        = var.azure_location
+  az_subnet_private_id  = module.azure_networks.az_subnet_private_id
 }
 
-#module "azure_db" {
-#  source = "./modules/db"
-#}
-
-#module "azure_container" {
-#  source = "./modules/container"
-#}
+module "azure_storage" {
+  source              = "./module/6-storage"
+  azure_rg_name       = module.azure_rg.azure_rg_name
+  name_project        = var.name_project
+  azure_location      = var.azure_location
+  az_subscription_id  = var.az_subscription_id
+}
